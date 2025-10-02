@@ -1,0 +1,4 @@
+spacy
+pymorphy3
+nltk
+matplotlib
