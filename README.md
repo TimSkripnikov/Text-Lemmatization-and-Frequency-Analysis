@@ -2,10 +2,9 @@
 
 ### Overview
 
-This project provides a **command-line tool** for text **lemmatization** and **frequency analysis** in **English** and **Russian**.
-The program reads text from an input file, performs preprocessing and lemmatization, counts lemma frequencies, and saves a **bar plot (PNG)** with the most frequent lemmas.
+This project provides a command-line tool for text **lemmatization** and **frequency analysis** in **English** and **Russian**.
+The program reads text from an input file, performs preprocessing and lemmatization, counts lemma frequencies, and saves a bar plot (PNG) with the most frequent lemmas.
 
----
 
 ### Installation
 
@@ -27,7 +26,6 @@ The program reads text from an input file, performs preprocessing and lemmatizat
    python -m spacy download en_core_web_sm
    ```
 
----
 
 ### Requirements (`requirements.txt`)
 
@@ -38,7 +36,6 @@ nltk
 matplotlib
 ```
 
----
 
 ### Usage
 
@@ -60,7 +57,6 @@ You can also specify a custom output file:
 python3 main.py input.txt way/to/my_output/plot.png
 ```
 
----
 
 ### Output
 
@@ -72,7 +68,6 @@ python3 main.py input.txt way/to/my_output/plot.png
   results/frequency_plot.png
   ```
 
----
 
 ### Example
 
